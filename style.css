@@ -84,3 +84,43 @@ h1 {
     width: 100px;
     height: 100px;
 }
+/* Style search section */
+.search-section {
+    margin-bottom: 30px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap; /* makes it responsive */
+}
+
+/* Style city input */
+#city-input {
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: 2px solid #ddd;
+    flex: 1;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+/* Input focus effect */
+#city-input:focus {
+    border-color: #4facfe;
+}
+
+/* Style search button */
+#search-btn {
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+/* Hover effect */
+#search-btn:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
